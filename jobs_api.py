@@ -2,8 +2,8 @@
 
 import requests
 
-APP_ID = "c50a1cff"
-APP_KEY = "4bd0559599e2a7bd752bd34cec28e7b6"
+APP_ID = ""
+APP_KEY = ""
 
 
 def fetch_jobs(career):
